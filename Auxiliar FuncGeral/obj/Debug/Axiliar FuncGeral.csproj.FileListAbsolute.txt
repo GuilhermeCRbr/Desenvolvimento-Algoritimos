@@ -1,0 +1,2 @@
+C:\Users\Usuario\OneDrive\Arquivos senac\ativdades\Desenvolvimento Algoritimos\Algoritimos C#\Axiliar FuncGeral\obj\Debug\Axiliar FuncGeral.csproj.AssemblyReference.cache
+C:\Users\Usuario\OneDrive\Arquivos senac\ativdades\Desenvolvimento Algoritimos\Algoritimos C#\Axiliar FuncGeral\obj\Debug\Axiliar FuncGeral.csproj.CoreCompileInputs.cache

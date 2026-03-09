@@ -1,0 +1,33 @@
+Comandos Para tirar o carro da garagem - exercico teste
+
+1	inicio
+2	/// Para tirar o carro da garagem
+3		levante do sofa
+4		ande ate a mesa
+5		pegue o chaveiro
+6		ande ate a garagem
+7			entre na garagem 
+8	/// a porta da garagem esta aberta
+9			abra o portão da garagem com o cotrole
+10			va ate o carro
+11				use a chave 
+12				destranque a porta do motorista
+13				abra a porta do carro 
+14					entre no carro	
+15					fechar a porta do carro
+16						coloque a chave no contato
+17						ligue o carro
+18							vire a chave para ligar o carro
+19						libere o freio de mão
+20						use o cambio
+21							use a re
+22								de a re
+23								use o pedal esquerdo para dar a re
+24						
+25						
+26								
+27						sai da garagem
+28						freie 
+29	/// o carro esta fora da garagem
+30
+31	fim

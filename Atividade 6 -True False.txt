@@ -1,0 +1,91 @@
+0
+1		///Atividade 1
+2
+3	int i_nro1 = 34, i_nro2 = 10;
+4	bool b_valida = (i_nro1 < i_nro2);  =============> errado
+5	Console.ReadLine(); 
+6
+7	int i_nro1 = true, i_nro2 = false;  =============> correção
+8	bool b_valida = (34 < 10);
+9	Console.ReadLine();
+10  
+11
+12		///Atividade 2
+13
+14	Console.WriteLine("Este é o numero: {0}", 9);  ==> errado
+15	Console.ReadLine();
+16
+17	int i_nro1 = true, i_nro2 = false;  =============> correção
+18	bool b_valida = (9 = 0 );
+19	Console.ReadLine();
+20
+21
+22		///Atividade 3
+23	
+24	int i_num
+25	bool b_valida = (0 > i_nro1);  	=================> errado
+26	Console.ReadLine();
+27
+28	int i_num = -1;
+29	bool b_valida =false;  ========================== > correção
+30	b_valida = i_num >=0;
+31
+32
+33		///Atividade 4
+34
+35	int i_nro1 = true, i_nro2 = false;
+36	bool b_valida = (10 < i_nro1);  =================> errado
+37	Console.ReadLine();
+38
+39	int i_num = 11;
+40	bool b_valida =false; 	=========================> correção
+41	b_valida = i_num >=10;
+42	Console.ReadLine();
+43
+44
+45		///Atividade 5
+46
+47	int i_nro1 = true, i_nro2 = false;
+48	bool b_valida = (12 > i_nro1, 55 < i_nro1);  ====> errado
+49	Console.ReadLine();
+50
+51	int i_num = 58;
+52	bool b_valida =false;   =========================> correção
+53	b_valida = i_num >=12 && i_num <=55;
+54	
+55
+56		///Atividade 6
+57
+58	int i_nro1 = true, i_nro2 = false;
+59	bool b_valida = (12 < i_nro1, 55 > i_nro1);  ====> errado
+60	Console.ReadLine();
+61
+62	int i_num = 58;
+63	bool b_valida =false; 
+64	b_valida = i_num >=12 || i_num <=55;  ===========> correção
+65
+66
+67		///Atividade 7
+68
+69	int i_num = 58;
+70	bool b_valida =false; 
+71	b_valida = i_num >=12 || i_num <=25 ;
+72
+73
+74		///Atividade 8
+75
+76	int i_num = 58;
+77	bool b_valida =false; 
+78	b_valida = (i_num >=12 && i_num % 2 == 0)
+79
+80
+81		///Atividade 9
+82
+83	int i_num = 58;
+84	bool b_valida =false; 	=========================> errado
+85	b_valida = (i_num % 7 == 0)
+86
+87	int i_num = 58;
+88	bool b_valida =false; 	=========================> correção
+89	b_valida = (i_num % 7 != 0)
+90

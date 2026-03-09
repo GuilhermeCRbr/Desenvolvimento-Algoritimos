@@ -1,0 +1,75 @@
+
+1
+int i_nro1 = 34, i_nro2 = 10;
+bool b_valida = (i_nro1 < i_nro2); = errado
+Console.ReadLine(); 
+
+int i_nro1 = true, i_nro2 = false;  = correção
+bool b_valida = (34 < 10);
+Console.ReadLine();
+
+2
+Console.WriteLine("Este é o numero: {0}", 9);
+Console.ReadLine();
+
+int i_nro1 = true, i_nro2 = false;  = correção
+bool b_valida = (9 =  );
+Console.ReadLine();
+
+
+3
+int i_num
+bool b_valida = (0 > i_nro1);  = errado
+Console.ReadLine();
+
+int i_num = -1;
+bool b_valida =false;   = correção
+b_valida = i_num >=0;
+
+4
+int i_nro1 = true, i_nro2 = false;
+bool b_valida = (10 < i_nro1);   = errado
+Console.ReadLine();
+
+int i_num = 11;
+bool b_valida =false; = correção
+b_valida = i_num >=10;
+
+
+5
+int i_nro1 = true, i_nro2 = false;
+bool b_valida = (12 > i_nro1, 55 < i_nro1);   = errado
+Console.ReadLine();
+
+int i_num = 58;
+bool b_valida =false;                  = correção
+b_valida = i_num >=12 && i_num <=55;
+
+6
+int i_nro1 = true, i_nro2 = false;
+bool b_valida = (12 < i_nro1, 55 > i_nro1);  = errado
+Console.ReadLine();
+
+int i_num = 58;
+bool b_valida =false; 
+b_valida = i_num >=12 || i_num <=55; = correção
+
+7
+int i_num = 58;
+bool b_valida =false; 
+b_valida = i_num >=12 || i_num <=25 ;
+
+8
+int i_num = 58;
+bool b_valida =false; 
+b_valida = (i_num >=12 && i_num % 2 == 0)
+
+9
+
+int i_num = 58;
+bool b_valida =false; 
+b_valida = (i_num % 7 == 0)
+
+int i_num = 58;
+bool b_valida =false; 
+b_valida = (i_num % 7 != 0)
