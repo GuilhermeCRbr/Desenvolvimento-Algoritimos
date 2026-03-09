@@ -1,0 +1,15 @@
+C:\Users\guilherme.cribeiro8\source\repos\Atividade 2\Atividade 2\bin\Debug\Atividade 2.exe.config
+C:\Users\guilherme.cribeiro8\source\repos\Atividade 2\Atividade 2\bin\Debug\Atividade 2.exe
+C:\Users\guilherme.cribeiro8\source\repos\Atividade 2\Atividade 2\bin\Debug\Atividade 2.pdb
+C:\Users\guilherme.cribeiro8\source\repos\Atividade 2\Atividade 2\obj\Debug\Atividade 2.csproj.AssemblyReference.cache
+C:\Users\guilherme.cribeiro8\source\repos\Atividade 2\Atividade 2\obj\Debug\MainWindow.g.cs
+C:\Users\guilherme.cribeiro8\source\repos\Atividade 2\Atividade 2\obj\Debug\App.g.cs
+C:\Users\guilherme.cribeiro8\source\repos\Atividade 2\Atividade 2\obj\Debug\Atividade 2_MarkupCompile.cache
+C:\Users\guilherme.cribeiro8\source\repos\Atividade 2\Atividade 2\obj\Debug\Atividade 2_MarkupCompile.lref
+C:\Users\guilherme.cribeiro8\source\repos\Atividade 2\Atividade 2\obj\Debug\MainWindow.baml
+C:\Users\guilherme.cribeiro8\source\repos\Atividade 2\Atividade 2\obj\Debug\Atividade 2.g.resources
+C:\Users\guilherme.cribeiro8\source\repos\Atividade 2\Atividade 2\obj\Debug\Atividade_2.Properties.Resources.resources
+C:\Users\guilherme.cribeiro8\source\repos\Atividade 2\Atividade 2\obj\Debug\Atividade 2.csproj.GenerateResource.cache
+C:\Users\guilherme.cribeiro8\source\repos\Atividade 2\Atividade 2\obj\Debug\Atividade 2.csproj.CoreCompileInputs.cache
+C:\Users\guilherme.cribeiro8\source\repos\Atividade 2\Atividade 2\obj\Debug\Atividade 2.exe
+C:\Users\guilherme.cribeiro8\source\repos\Atividade 2\Atividade 2\obj\Debug\Atividade 2.pdb

@@ -1,0 +1,5 @@
+C:\Users\guilherme.cribeiro8\source\repos\12.09.24\12.09.24\obj\Debug\12.09.24.csproj.AssemblyReference.cache
+C:\Users\guilherme.cribeiro8\source\repos\12.09.24\12.09.24\obj\Debug\MainWindow.g.cs
+C:\Users\guilherme.cribeiro8\source\repos\12.09.24\12.09.24\obj\Debug\App.g.cs
+C:\Users\guilherme.cribeiro8\source\repos\12.09.24\12.09.24\obj\Debug\12.09.24_MarkupCompile.cache
+C:\Users\guilherme.cribeiro8\source\repos\12.09.24\12.09.24\obj\Debug\12.09.24_MarkupCompile.lref
